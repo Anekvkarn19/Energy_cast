@@ -25,7 +25,8 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Dataset
-data/
+data/*
+!data/PJME_hourly.csv
 
 # Editor directories and files
 .vscode/*
